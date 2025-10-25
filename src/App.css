@@ -1,0 +1,66 @@
+.App {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+  min-height: 100vh;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.cityname h2 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+div > p {
+  font-size: 1.1rem;
+  color: #34495e;
+}
+
+h2 {
+  margin: 10px 0;
+  color: #2980b9;
+}
+
+.loading {
+  font-size: 1.5rem;
+  color: #888;
+}
+
+.weather-details {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(44, 62, 80, 0.08);
+  padding: 24px;
+  margin: 20px auto;
+  max-width: 400px;
+}
+
+@media (max-width: 600px) {
+  .App {
+    padding: 10px 0;
+  }
+  .weather-details {
+    padding: 12px;
+    max-width: 95vw;
+  }
+}
+.search-input {
+  margin-bottom: 20px;
+  width: 40vw;
+  height: 40px;
+  font-size: large;
+  font-weight: bold;
+  border-radius: 10px;
+  
+}
+.search-btn{
+  background-color: red;
+  height: 40px;
+  width: 20vw;
+
+}
+.search-btn:hover{
+  background-color: aqua;
+  border-radius: 10px;
+}
